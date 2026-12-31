@@ -1,11 +1,6 @@
 name: Release Syncthing
 
-on:
-  push:
-    branches:
-      - release
-      - release-rc*
-
+on: workflow_dispatch
 permissions:
   contents: write
 
