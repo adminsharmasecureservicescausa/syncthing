@@ -1,11 +1,6 @@
 name: Build Infrastructure Images
 
-on:
-  push:
-    branches:
-      - infrastructure
-      - infra-*
-
+on: workflow_dispatch
 env:
   GO_VERSION: "~1.27.0"
   CGO_ENABLED: "0"
